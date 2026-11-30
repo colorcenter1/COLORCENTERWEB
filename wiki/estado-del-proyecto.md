@@ -2,12 +2,61 @@
 tipo: estado
 estado: vigente
 creado: 2026-11-06
-actualizado: 2026-11-19
+actualizado: 2026-11-30
 tags: [proyecto, estado]
 fuentes: [../PLAN%20TRABAJO.md, ../landing/package.json, ../landing/README.md, ../landing/src/App.tsx]
 ---
 # Estado del proyecto
 
+## Despliegue de revisión (2026-11-30)
+- Se publicó la versión completa de `landing/` en un proyecto Vercel independiente, `color-center-web-preview`, porque la cuenta disponible no contenía el proyecto original. URL pública: `https://color-center-web-preview.vercel.app/`.
+- Vercel indicó `READY`; se abrió la página en navegador sin iniciar sesión y comprobó HTTP 200, la bienvenida actual, enlaces WhatsApp con el nuevo número y carga HTTP 200 de una imagen de promoción y una imagen de catálogo. El sitio conserva `X-Robots-Tag: noindex, nofollow`.
+- Este proyecto **no reemplaza** `color-center-landing.vercel.app`, que permanece intacto. La vinculación automática con GitHub no se completó por falta de conexión GitHub en esta cuenta; los siguientes cambios requerirán un despliegue manual. La cuenta Hobby no permitió caducidad automática para el proyecto.
+- Compilación y prerender correctos; advertencia de chunk 3D mayor a 500 kB. No se ejecutaron pruebas. `Docs/` no se incluyó.
+
+## WhatsApp de contacto actualizado (2026-11-30)
+- El propietario reemplazó el número oficial por `+57 318 387 4667`. Se actualizó el dato central usado por botones, mensajes y versión sin JavaScript, y las expectativas de URL.
+- El número ya está en la versión pública de revisión. Build y prerender completados; pruebas no ejecutadas.
+
+## Ajuste tipográfico de la bienvenida (2026-11-30)
+- El titular ahora separa visualmente «¡Bienvenido!» y «COLORCENTER»: saludo amarillo; nombre unido, mayúsculo, blanco y de mayor tamaño.
+- «Consultar productos» y «Probar colores» usan botones de vidrio translúcido con rebote breve al pasar el cursor. Se conserva la reducción de movimiento.
+- Build y prerender completados; aviso existente de chunk 3D sobre 500 kB. Revisión visual local pendiente. Sin publicación remota.
+
+## Ajustes visuales de la bienvenida (2026-11-30)
+- Se centró y amplió el titular sobre la imagen; se añadió un velo blanco translúcido suave y se conservaron contraste y lectura mediante una capa azul tenue.
+- Las opciones «Consultar productos» y «Probar colores» ahora comparten el mismo diseño y ocupan columnas iguales. Las muestras del abanico se elevan al pasar el cursor en equipos compatibles; se respeta `prefers-reduced-motion`.
+- `npm.cmd run build` y prerender completaron correctamente; sigue el aviso de chunk 3D sobre 500 kB. `git diff --check` correcto. Vista previa visual revisada en móvil a través de `http://localhost:3002/`. Sin publicación remota.
+
+## Portada y movimiento de interfaz (2026-11-30)
+- La portada local muestra la imagen ilustrativa existente del pintor con pistola, el mensaje grande «¡Bienvenido a Color Center!» y dos acciones principales. La imagen tiene zoom lento alternado de 32 segundos; se desactiva si el visitante prefiere movimiento reducido.
+- El abanico de 20 tonos se separó debajo como segundo bloque visual. Tarjetas de productos/categorías y opciones de la guía se elevan suavemente al pasar el cursor en equipos con ratón; el efecto no se fuerza en pantallas táctiles.
+- `npm.cmd run build` compiló y prerenderizó correctamente, con el aviso habitual de fragmento 3D superior a 500 kB. No se ejecutaron lint ni pruebas. Vista previa local: `http://127.0.0.1:3001/`; el navegador integrado agotó el tiempo de espera, así que la revisión visual no queda confirmada. Sin publicación remota.
+
+## Carrusel promocional y publicación (2026-11-30)
+- Se prepararon tres artes verticales 1080 × 1350 para redes, con logo y paleta Colorcenter, copy gancho, beneficios basados en fichas de Baslac 40-10/40-40 y Autolack PUR DTM, y un espacio vacío para escribir precios. PNG listos y SVG editables: `entregables/carrusel-rendimiento/`; copia servida desde `landing/public/promos/carrusel-rendimiento/`.
+- Paquete descargable: `entregables/carrusel-rendimiento-ColorCenter.zip`. La web conserva también las modificaciones acumuladas del catálogo, paleta y simulador.
+- `npm.cmd run build` completó correctamente el 2026-11-30; Vite avisó que un fragmento JavaScript supera 500 kB. No se ejecutaron lint ni pruebas.
+- Publicación remota pendiente: Vercel CLI no está instalada y no fue posible obtenerla porque el entorno no resolvió `registry.npmjs.org`. La sesión de navegador no permitió verificar el panel de Vercel. El sitio publicado anteriormente no se modificó; no se cambió dominio ni se creó una publicación nueva.
+
+## Actualización local del catálogo y simulador (2026-11-26)
+- El catálogo comparativo ahora incluye resúmenes breves Autolack sustentados por las fichas recibidas: Entonadores PS, esmaltes PUR DTM y epóxicos industriales, masilla poliéster, fondos monocomponentes/epóxicos, Diluyente PUR ATL y catalizadores con sistema identificado.
+- Barniz Express/Plus se muestran como referencias con ficha propia pendiente. No se agregaron fotos Autolack de productos sin correspondencia técnica verificada ni se copiaron nuevas imágenes a `landing/public/`.
+- En el simulador se reforzó el brillo rojo y el tamaño vertical de las luces traseras del vehículo 3D genérico; ahora se distinguen mejor al girar hacia atrás.
+- Vista previa local activa: `http://127.0.0.1:3001/`. Verificación visual manual en el navegador integrado, a ~506 px de ancho; no se revisó escritorio en esta actualización. Compilación, lint y pruebas no ejecutadas.
+
+## Catálogo visual y portada (2026-11-26)
+- Se amplió la columna del abanico cromático en escritorio para ocupar más del espacio superior derecho; en pantallas estrechas la portada conserva una sola columna.
+- Se copiaron a `landing/public/catalog/` tres imágenes Baslac (20-24, 40-10 y 40-40) y cuatro recortes de tarjetas Autolack (PUR DTM, epóxico industrial, masilla poliéster y Diluyente PUR ATL), cada una enlazada a una ficha técnica de la misma familia/producto. Las copias públicas son selectivas; Docs conserva los originales.
+- Se publicaron copias de cuatro fichas Autolack emparejadas. Baslac apunta a fichas oficiales de BASF/Baslac (sitio EMEA), porque no se recibieron PDFs Baslac en Docs. No se agregaron imágenes Sherwin-Williams al no validar ficha coincidente.
+- Se retiró de `landing/public/` la antigua foto de tres envases sin fichas coincidentes; su original permanece en Docs. En la sección destacada se usa ahora una foto ilustrativa de aplicación con licencia Pexels.
+- Revisión visual manual en navegador: portada revisada a 1366 px y catálogo en móvil a 390 px; se corrigió el ajuste de productos sin imagen. Build, lint y pruebas no ejecutadas; no hubo publicación remota.
+
+## Revisión de archivos Autolack (2026-11-26)
+- Inventario recursivo: 114 PDF y 42 PNG en Docs, incluidos 114 PDF y 33 capturas en `Docs/autolack/`. Los PDF Autolack forman 20 grupos de contenido idéntico; 41 archivos de poliéster son copias de la ficha “Entonadores PS”, no 41 fichas distintas.
+- **Instrucción expresa del propietario:** no subir a la web imágenes que no tengan su ficha técnica correspondiente. Ninguna imagen nueva de Autolack, baslac ni Sherwin-Williams se copió a `landing/public/`. Imágenes sin correspondencia se excluyen hasta recibir una ficha correcta.
+- Se detectó discrepancia de proporción en `CATALIZADOR HS.pdf`; no publicar esa recomendación hasta aclaración. Se identificaron PDFs con títulos internos que no corresponden a nombres como Wash Primer y Autoimprimante Gris.
+- Consultar [[documentos-y-activos]] para el inventario y exclusiones, y [[catalogo-por-marcas]] para las reglas del catálogo.
 ## Rediseño según el plan de trabajo (2026-11-10)
 
 - **Implementado localmente:** rediseño completo de la landing siguiendo `PLAN TRABAJO.md`. Estructura: encabezado → portada → simulador → productos y categorías → asesoría → cómo comprar → preguntas → ubicación y contacto → pie. Ver [[estructura-de-la-landing]].
@@ -65,3 +114,19 @@ fuentes: [../PLAN%20TRABAJO.md, ../landing/package.json, ../landing/README.md, .
 - **Implementado en código local:** guía de tres decisiones que filtra el catálogo por tipo de trabajo, categoría y marca; lista temporal para agregar/quitar productos y preparar una sola cotización por WhatsApp; campo opcional de código de pintura en el simulador, prellenado en la consulta por WhatsApp. La persona puede adjuntar una foto desde WhatsApp. No se almacena la lista ni se recopilan datos personales adicionales.
 - **Alcance:** WhatsApp sin pago, cuenta, automatización o inventario conectado. Precios, existencias, presentación y compatibilidad se confirman con el asesor. Decisión del propietario en [[decisiones]].
 - **Comprobación:** `git diff --check` inicial sin errores. Falta build/lint, revisión visual y funcional en navegador; las dependencias locales `vite`/`tsc` no están disponibles según la revisión previa del mismo día.
+
+## Vista previa local (2026-11-19)
+- Se instalaron las 82 dependencias declaradas en `landing/package-lock.json` con `npm.cmd ci --no-audit --no-fund`; no se modificó el bloqueo.
+- Servidor Vite iniciado y listo en `http://127.0.0.1:3000/` (`npm.cmd run dev`, desde `landing/`). Dejar abierta la sesión del servidor para mantenerlo activo; se detiene con Ctrl+C en esa terminal.
+- El navegador integrado no pudo conectarse a la dirección local y devolvió `ERR_CONNECTION_TIMED_OUT`; la herramienta de control del Chrome de escritorio no pudo determinar su URL y detuvo su uso. Por ello no se confirma revisión visual. Se puede abrir la dirección anterior desde Chrome/Edge en el mismo computador.
+- **Corrección:** el primer proceso quedó aislado y el puerto no aceptaba conexiones. Se reinició Vite fuera del aislamiento de red, enlazado solo a `127.0.0.1:3000` (no expuesto a la red local). `curl.exe` confirmó respuesta HTTP y la página se abrió en el navegador integrado. Captura visible verificada en viewport estrecho (~504 px); queda pendiente la revisión de escritorio y las interacciones completas.
+
+## Promoción Colorcenter (2026-11-20)
+- Se editó el archivo de referencia original para conservar los productos, envases, marcas, composición, textos y precio; se sustituyó únicamente el nombre principal PaintColor por Colorcenter. Activo final: `landing/public/promos/combo-colorcenter.png`, PNG de 1080 × 1182.
+- El propietario aclaró que maneja los mismos productos y pidió mantener Sherwin-Williams. La pieza no se publicó; confirmar precio y disponibilidad antes de difundirla si cambian.
+
+## Carrusel promocional Colorcenter (2026-11-20)
+- Se prepararon tres piezas verticales PNG individuales de 1080 × 1350: `landing/public/promos/combo-colorcenter-01.png`, `-02.png` y `-03.png`. Se usó el wordmark oficial recortado del cartel/logo de Colorcenter y la paleta azul marino, azul, amarillo y blanco; diseño limpio y coherente entre láminas. Revisión visual a tamaño completo completada.
+- El contenido y precio de $160.000 siguen la indicación del propietario. Las fotos de envases/productos se derivaron de la referencia que adjuntó; verificar que presentación y etiqueta correspondan al inventario real. No publicado.
+- Fuentes oficiales consultadas: [Barniz 8937](https://www2.sherwin-auto.com.br/produtos/vernizes/vernizes-alta-performance/verniz-alto-solidos-8937/), [Ultra 7000](https://www.sherwin-auto.com.br/produtos/tintas/tintas-base-poliester/ultra-7000-ultrabase/) y [Pano Pega Poeira SW](https://www.sherwin-auto.com.br/produtos/equipamentos-e-acessorios/equipamentos-e-acessorios-preparacao-e-pintura/pano-pega-poeira-sw/).
+- La página oficial consultada para thinner es 454; el arte conserva “Disolvente 450” por indicación del propietario. Confirmar referencia exacta y disponibilidad antes de publicar.

@@ -10,6 +10,15 @@ const WORK_OPTIONS = [
   { label: 'Pulir o aplicar el producto', categories: ['Pulimento y accesorios de pulido', 'Aerosoles y herramientas'] },
   { label: 'Todavía no estoy seguro', categories: CATEGORY_NAMES },
 ];
+const PRODUCT_MEDIA: Record<string, { image: string; sheet: string; position?: number }> = {
+  'baslac|20-24 / 20-34 / 20-94 2K Primerfiller': { image: '/catalog/baslac/20-24-primerfiller.jpg', sheet: 'https://techinfo.baslac.com/documents/pdf/tech_infos/en_EMEA/20-24_34_94_EMEA.pdf' },
+  'baslac|40-10 2K Panel Clear': { image: '/catalog/baslac/40-10-panel-clear.jpg', sheet: 'https://techinfo.baslac.com/en/40-10.pdf' },
+  'baslac|40-40 2K Universal Clear': { image: '/catalog/baslac/40-40-universal-clear.jpg', sheet: 'https://techinfo.baslac.com/documents/pdf/tech_infos/en_EMEA/40-40_EMEA.pdf' },
+  'autolack|Esmaltes PUR DTM — recubrimiento directo sobre metal': { image: '/catalog/autolack/dtm.png', sheet: '/catalog/autolack/ESM-PUR-NEGRO-DTM.pdf' },
+  'autolack|Esmalte epóxico industrial — acabado de uso industrial': { image: '/catalog/autolack/epoxico-industrial.png', sheet: '/catalog/autolack/ESM-EPOXICO-INDUSTRIAL-BLANCO.pdf' },
+  'autolack|Masilla Poliéster — relleno y corrección sobre acero o fibra de vidrio': { image: '/catalog/autolack/masilla-poliester.png', sheet: '/catalog/autolack/MASILLA-POLIESTER.pdf' },
+  'autolack|Diluyente PUR ATL — dilución de productos PUR según ficha del sistema': { image: '/catalog/autolack/diluyente-pur-atl.png', sheet: '/catalog/autolack/DILUYENTE-PUR-ATL.pdf' },
+};
 type QuoteItem = { key: string; brand: string; category: string; product: string };
 
 export function BrandCatalog() {
@@ -40,11 +49,6 @@ export function BrandCatalog() {
             Elige qué necesitas y revisa qué publica cada marca. Las descripciones resumen la función indicada por el fabricante; un asesor confirma referencias, precio y existencia en Color Center.
           </p>
         </div>
-        <figure className="brand-catalog-photo">
-          <img src="/catalog/proceso-pintura-ilustrativo.jpg" alt="Aplicación ilustrativa de pintura automotriz con pistola" width="1200" height="1800" loading="lazy" decoding="async" />
-          <figcaption>Foto ilustrativa de proceso, no corresponde a un producto de las marcas listadas. Gustavo Fring / Pexels.</figcaption>
-        </figure>
-
         <div className="catalog-guide">
           <div className="catalog-guide-heading">
             <div><span className="catalog-guide-kicker">Guía rápida · paso {guideStep + 1} de 3</span><h3>¿Qué necesitas hacer?</h3></div>
@@ -89,7 +93,8 @@ export function BrandCatalog() {
                   <ul>{products.map((product) => {
                     const key = `${brand.id}|${categoryName}|${product}`;
                     const chosen = quoteItems.some(({ key: selectedKey }) => selectedKey === key);
-                    return <li className="catalog-product-choice" key={product}><span>{product}</span><button type="button" className="catalog-add" aria-pressed={chosen} onClick={() => toggleQuote({ key, brand: brand.name, category: categoryName, product })}>{chosen ? 'Agregado' : 'Agregar a mi lista'}{chosen ? null : <Plus size={14} aria-hidden="true" />}</button></li>;
+                    const media = PRODUCT_MEDIA[`${brand.id}|${product}`];
+                    return <li className={`catalog-product-choice${media ? ' has-media' : ''}`} key={product}>{media && <img className="catalog-product-image" src={media.image} alt={`Imagen ilustrativa del producto ${product}`} loading="lazy" decoding="async" />}<span>{product}</span>{media && <a className="catalog-tds" href={media.sheet} target="_blank" rel="noopener noreferrer">Ficha técnica <ArrowUpRight size={14} aria-hidden="true" /></a>}<button type="button" className="catalog-add" aria-pressed={chosen} onClick={() => toggleQuote({ key, brand: brand.name, category: categoryName, product })}>{chosen ? 'Agregado' : 'Agregar a mi lista'}{chosen ? null : <Plus size={14} aria-hidden="true" />}</button></li>;
                   })}</ul>
                 ) : (
                   <p className="brand-unlisted">La fuente oficial consultada no lista productos de esta categoría.</p>
@@ -100,7 +105,7 @@ export function BrandCatalog() {
             );
           })}
         </div>
-        <p className="brand-catalog-disclaimer">Las listas y funciones son informativas y resumen fuentes oficiales regionales; no confirman distribución, inventario ni compatibilidad local. Las fotos y nombres de envases de fabricante no se reutilizan aquí porque sus derechos no están abiertos.</p>
+        <p className="brand-catalog-disclaimer">Las listas y funciones son informativas y resumen fuentes oficiales regionales; no confirman distribución, inventario ni compatibilidad local. Las imágenes Autolack son recortes ilustrativos de los archivos recibidos y se muestran solo junto a su ficha coincidente. Las fichas baslac enlazan a su sitio oficial EMEA; referencias y existencia local se confirman con el asesor.</p>
       </div>
     </section>
   );

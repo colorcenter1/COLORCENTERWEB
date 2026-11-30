@@ -1,5 +1,4 @@
-import { MapPin, MessageCircle, Palette, Store } from 'lucide-react';
-import { BUSINESS } from '../../data/business';
+import { MessageCircle, Palette } from 'lucide-react';
 import { generalInquiry, whatsappUrl } from '../../lib/whatsapp';
 import { ChipFan } from './ChipFan';
 
@@ -10,40 +9,46 @@ interface HeroProps {
 export function Hero({ onTryColors }: HeroProps) {
   return (
     <section id="inicio" className="hero" aria-labelledby="hero-title">
-      <div className="wrap hero-grid">
-        <div className="hero-copy">
-          <h1 id="hero-title">
-            Pinturas e insumos automotrices <span>en Valledupar</span>
-          </h1>
-          <p className="lede">
-            Barnices, catalizadores, cintas, lijas, pistolas, ceras y complementos para pintar tu vehículo.
-            Consulta por WhatsApp, confirma precio y disponibilidad, y recoge en nuestra sede.
-          </p>
-          <div className="hero-actions">
-            <a
-              className="btn btn-primary"
-              href={whatsappUrl(generalInquiry())}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <MessageCircle size={18} aria-hidden="true" />
-              Consultar productos
-            </a>
-            <a className="btn btn-ghost" href="#simulador" onClick={onTryColors}>
-              <Palette size={18} aria-hidden="true" />
-              Probar colores
-            </a>
+      <div className="wrap">
+        <div className="hero-banner">
+          <img
+            src="/catalog/proceso-pintura-ilustrativo.jpg"
+            alt="Pintor aplicando pintura automotriz con pistola sobre la carrocería"
+            width="1200"
+            height="1800"
+            fetchPriority="high"
+            decoding="async"
+          />
+          <div className="hero-copy">
+            <span className="hero-kicker">Pinturas e insumos automotrices · Valledupar</span>
+            <h1 id="hero-title">
+              <span className="hero-welcome-line">¡Bienvenido!</span>
+              <strong className="hero-brand-line">COLORCENTER</strong>
+            </h1>
+            <div className="hero-actions">
+              <a
+                className="btn btn-primary"
+                href={whatsappUrl(generalInquiry())}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <MessageCircle size={18} aria-hidden="true" />
+                Consultar productos
+              </a>
+              <a className="btn btn-primary" href="#simulador" onClick={onTryColors}>
+                <Palette size={18} aria-hidden="true" />
+                Probar colores
+              </a>
+            </div>
+            <small className="hero-photo-credit">Foto ilustrativa · Gustavo Fring / Pexels</small>
           </div>
-          <ul className="hero-facts">
-            <li>
-              <MapPin size={16} aria-hidden="true" />
-              {BUSINESS.streetAddress}, {BUSINESS.locality}
-            </li>
-            <li>
-              <Store size={16} aria-hidden="true" />
-              Venta de productos con recogida en sede
-            </li>
-          </ul>
+        </div>
+      </div>
+      <div className="wrap palette-showcase">
+        <div className="palette-showcase-copy">
+          <span className="palette-kicker">Inspírate con el color</span>
+          <h2>Encuentra el tono que imaginas</h2>
+          <p>Muestras orientativas para explorar el próximo color de tu vehículo.</p>
         </div>
         <ChipFan />
       </div>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00B9D6"/><stop offset=".52" stop-color="#0051E0"/><stop offset="1" stop-color="#001250"/></linearGradient>
+    <clipPath id="product"><rect x="590" y="390" width="415" height="620" rx="36"/></clipPath>
+    <style>@font-face{font-family:Archivo;src:url('./medios/archivo-latin.woff2') format('woff2');font-weight:100 900}text{font-family:Archivo,Arial,sans-serif}</style>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#field)"/>
+  <path d="M0 0H1080V218C875 275 760 220 552 290S183 384 0 332Z" fill="#001250"/>
+  <path d="M0 310C190 348 350 319 522 269S843 202 1080 255" fill="none" stroke="#FEC909" stroke-width="9"/>
+  <g fill="#FEC909" opacity=".9"><circle cx="951" cy="380" r="9"/><circle cx="989" cy="408" r="5"/><circle cx="930" cy="431" r="5"/><circle cx="1003" cy="455" r="8"/><circle cx="956" cy="483" r="4"/><circle cx="1000" cy="512" r="5"/></g>
+  <image href="./medios/logo-color-center.png" x="60" y="44" width="74" height="74"/>
+  <text x="154" y="78" font-size="32" font-weight="900" fill="#fff">COLOR</text><text x="286" y="78" font-size="32" font-weight="500" fill="#08D0E8">CENTER</text>
+  <text x="154" y="108" font-size="16" font-weight="600" fill="#D9E7FF" letter-spacing="2">COLOR • ACABADO • ASESORÍA</text>
+  <text x="1015" y="82" text-anchor="end" font-size="18" font-weight="800" fill="#FEC909">SISTEMA PUR  /  03</text>
+  <text x="62" y="398" font-size="52" font-weight="900" fill="#fff">¿METAL AL</text>
+  <text x="62" y="459" font-size="52" font-weight="900" fill="#FEC909">DESCUBIERTO?</text>
+  <text x="66" y="531" font-size="22" font-weight="650" fill="#E6F8FF">Esmalte PUR DTM de Autolack:</text>
+  <text x="66" y="566" font-size="22" font-weight="650" fill="#E6F8FF">aplicación directa sobre metal.</text>
+  <path d="M65 602H470" stroke="#FEC909" stroke-width="9" stroke-linecap="round"/>
+  <path d="M65 699H396" stroke="#fff" stroke-width="2" opacity=".6"/>
+  <text x="65" y="650" font-size="18" font-weight="850" fill="#fff" letter-spacing="1.5">ESMALTE POLIURETANO · PROFESIONAL</text>
+  <path d="M547 389L579 355H1019L1051 393V1039L1016 1071H579L547 1037Z" fill="#F4F8FF"/>
+  <image href="./medios/autolack-pur-dtm.png" x="568" y="370" width="456" height="684" preserveAspectRatio="xMidYMid meet" clip-path="url(#product)"/>
+  <path d="M0 827C150 780 287 828 405 880V1074H0Z" fill="#FEC909"/>
+  <text x="66" y="914" font-size="17" font-weight="900" fill="#001250" letter-spacing="2">FAMILIA DE ACABADO</text>
+  <text x="65" y="970" font-size="47" font-weight="900" fill="#001250">PUR DTM</text>
+  <text x="67" y="1005" font-size="19" font-weight="700" fill="#001250">Industrias Autolack</text>
+  <rect x="62" y="1116" width="956" height="119" rx="23" fill="#fff"/>
+  <text x="96" y="1157" font-size="17" font-weight="900" fill="#0051E0" letter-spacing="2">DEJA AQUÍ EL PRECIO</text>
+  <path d="M96 1200H610" stroke="#9DABC9" stroke-width="3" stroke-linecap="round"/>
+  <rect x="704" y="1140" width="277" height="70" rx="20" fill="#001250"/>
+  <text x="842" y="1183" text-anchor="middle" font-size="19" font-weight="900" fill="#fff">PÍDELO EN COLORCENTER</text>
+  <text x="62" y="1292" font-size="16" font-weight="650" fill="#E2F3FF">Consulta disponibilidad · La aplicación debe seguir la ficha técnica completa.</text>
+  <text x="1015" y="1292" text-anchor="end" font-size="17" font-weight="900" fill="#FEC909">GUÁRDALO Y COTIZA →</text>
+</svg>

@@ -51,15 +51,15 @@ function CategoryTile({ category, isFeatured }: CategoryTileProps) {
       {isFeatured && (
         <figure className="product-feature-photo">
           <img
-            src="/products/productos-de-pintura.jpg"
-            alt="Envases de productos para pintura automotriz"
-            width="901"
-            height="857"
+            src="/catalog/proceso-pintura-ilustrativo.jpg"
+            alt="Aplicación ilustrativa de pintura automotriz con pistola"
+            width="1200"
+            height="1800"
             loading="lazy"
             decoding="async"
           />
           <figcaption>
-            Imagen de producto recibida. Confirma por WhatsApp la presentación y disponibilidad actuales.
+            Imagen ilustrativa de aplicación; no representa envases ni una marca del catálogo.
           </figcaption>
         </figure>
       )}

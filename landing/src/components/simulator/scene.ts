@@ -178,8 +178,26 @@ export function createSimulatorScene(container: HTMLElement, onContextLost: () =
         const nodeName = child.name.toLowerCase();
         if (nodeName.includes('license plate') || nodeName.includes('steeringemblem')) child.visible = false;
         if (!(child instanceof Mesh)) return;
+        if (nodeName === 'bodytaillights') {
+          child.geometry.computeBoundingBox();
+          const centerY = child.geometry.boundingBox?.getCenter(new Vector3()).y ?? 0;
+          const positions = child.geometry.attributes.position;
+          for (let index = 0; index < positions.count; index += 1) {
+            positions.setY(index, centerY + (positions.getY(index) - centerY) * 1.8);
+          }
+          positions.needsUpdate = true;
+          child.geometry.computeVertexNormals();
+          child.geometry.computeBoundingBox();
+        }
         const materials: Material[] = Array.isArray(child.material) ? child.material : [child.material];
         for (const material of materials) {
+          if (material.name.toLowerCase() === 'brakelight' && material instanceof MeshStandardMaterial) {
+            material.color.set('#c51e32');
+            material.emissive.set('#ff1837');
+            material.emissiveIntensity = 3.2;
+            material.roughness = 0.24;
+            material.needsUpdate = true;
+          }
           if (/^paint\s/i.test(material.name)) {
             if (material instanceof MeshPhysicalMaterial) {
               material.metalness = 0.45;

@@ -44,11 +44,11 @@ describe('contraste', () => {
 describe('enlaces de WhatsApp', () => {
   it('codifica el mensaje y usa el número del negocio', () => {
     const url = whatsappUrl('Hola & gracias');
-    expect(url).toBe('https://wa.me/573004426477?text=Hola%20%26%20gracias');
+    expect(url).toBe('https://wa.me/573183874667?text=Hola%20%26%20gracias');
   });
 
   it('omite el texto vacío', () => {
-    expect(whatsappUrl('   ')).toBe('https://wa.me/573004426477');
+    expect(whatsappUrl('   ')).toBe('https://wa.me/573183874667');
   });
 
   it('incluye el producto consultado', () => {

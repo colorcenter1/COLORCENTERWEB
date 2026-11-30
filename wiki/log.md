@@ -148,3 +148,91 @@ fuentes: [../AGENTS.md, ../landing/package.json, ../landing/src/data/mockData.ts
 - Se añadieron las funciones al código existente de React/TypeScript. La lista y el código solo viven en el navegador y pasan a WhatsApp únicamente si el visitante decide abrir el enlace; no se añadieron pagos, cuentas ni backend.
 - Wiki actualizada: [[catalogo-por-marcas]], [[decisiones]], [[inventario-de-datos-web]] y [[estado-del-proyecto]].
 - Falta build/lint, revisión visual de escritorio/móvil y comprobación funcional debido a la disponibilidad local de `vite`/`tsc`.
+
+## [2026-11-19] vista previa | Se inicia servidor de desarrollo
+- Se instalaron las dependencias del `package-lock.json` con `npm.cmd ci --no-audit --no-fund` (82 paquetes); se ejecutó `npm.cmd run dev` y Vite quedó listo en `http://127.0.0.1:3000/`.
+- El navegador integrado no alcanzó el servidor local (timeout); el control de Chrome del escritorio se detuvo porque no pudo determinar su URL con suficiente certeza. La revisión visual queda pendiente; abrir la dirección en un navegador del mismo computador.
+
+## [2026-11-19] vista previa | Se corrige acceso local
+- El proceso inicial escuchaba en el puerto, pero no aceptaba conexiones desde el navegador por el aislamiento de red. Se reinició Vite con acceso elevado, enlazado únicamente a `127.0.0.1`.
+- `curl.exe` confirmó respuesta local y el navegador integrado cargó Color Center. Se mostró la captura a ~504 px de ancho; faltan escritorio y recorrido funcional completo.
+
+# [2026-11-20] promoción Colorcenter | Combo automotriz
+- Se creó una pieza vectorial original para publicar el combo con marca principal Colorcenter y Sherwin-Williams en los envases. Se retiró PaintColor.
+- Contenido según la referencia del propietario: barniz ¼ 8937 o C21, poliéster blanco ¼, disolvente 450 ¼, una toalla de microfibra, un Tack Rag y precio $160.000.
+- Activo: `landing/public/promos/combo-colorcenter.svg` (1080 × 1350). No publicado. El navegador local bloqueó la vista previa del archivo; se registró como pendiente en inventario/estado.
+
+## [2026-11-20] promoción Colorcenter | Corrección sobre arte original
+- El propietario aclaró que se debía conservar la misma imagen y los mismos productos, y cambiar únicamente el nombre PaintColor por Colorcenter, manteniendo Sherwin-Williams.
+- Se editó el PNG adjunto original y se reemplazó el arte vectorial previo por `landing/public/promos/combo-colorcenter.png` (1080 × 1182). Vista previa verificada; los productos, envases, demás textos y precio permanecen como en la referencia.
+
+## [2026-11-20] Carrusel de promoción Colorcenter
+- Solicitud: preparar tres imágenes HD para publicar con la identidad Colorcenter, productos del combo de $160.000 y consulta de fuentes oficiales Sherwin-Williams.
+- Resultado: tres PNG individuales de 1080 × 1350 revisados visualmente. Wordmark y paleta de `Docs/logo/CARTEL-COLORCENTER.jpg`; fotos de producto derivadas del adjunto del propietario. No se publicó externamente.
+- Fuentes oficiales: [Barniz 8937](https://www2.sherwin-auto.com.br/produtos/vernizes/vernizes-alta-performance/verniz-alto-solidos-8937/), [Ultra 7000](https://www.sherwin-auto.com.br/produtos/tintas/tintas-base-poliester/ultra-7000-ultrabase/) y [Pano Pega Poeira SW](https://www.sherwin-auto.com.br/produtos/equipamentos-e-acessorios/equipamentos-e-acessorios-preparacao-e-pintura/pano-pega-poeira-sw/).
+- Pendiente: confirmar si el disolvente de la oferta es 450 (la página oficial encontrada identifica Thinner 454) y validar precio/existencias antes de publicar.
+
+## [2026-11-26] catálogo | Revisión de la página oficial de Autolack
+- La página oficial lista catálogos para poliuretano, poliéster, monocomponente, madera, epóxico y auxiliares; también enlaza colores, lanzamientos y certificados de análisis.
+- El propietario descargará archivos disponibles y los subirá a `Docs/`. Pendiente de catalogarlos al recibirlos, conservando originales y distinguiendo información del fabricante de disponibilidad en Colorcenter.
+- Fuente: [Industrias Autolack SAS — Productos](https://autolack.com.co/productos/productos.html). Los detalles internos de los catálogos dinámicos no se pudieron extraer en esta revisión.
+
+## [2026-11-26] catálogo | Revisión de documentos Autolack
+- Se revisaron visualmente las ocho capturas de tarjetas del catálogo PUR y una ficha PDF de Entonadores PS. Las 41 fichas PDF presentes en `Docs/autolack/poliester/` tienen el mismo SHA-256 y tamaño (311.931 bytes): son copias idénticas, aunque sus nombres sugieren productos distintos.
+- La ficha común (3 páginas; metadatos 2025-04-07) indica mezcla 1:1 v/v con Diluyente PUR ATL, 2–3 manos y tiempos de oreo propios del sistema Entonadores PS; restringe su uso a personal profesional/pintores calificados. Se documentó sin extender sus instrucciones a otros productos.
+- Inventario, estado y catálogo actualizados en [[documentos-y-activos]], [[estado-del-proyecto]] y [[catalogo-por-marcas]]. Pendiente recibir descargas diferenciadas por producto.
+
+## [2026-11-26] catálogo | Criterio visual y asesoría Autolack
+- El propietario autorizó recortar las tarjetas de las capturas PUR para usar la imagen genérica con el nombre correcto, preservando capturas originales y sin presentar la lata como envase exacto.
+- Aclaró que el cliente normalmente recibe asesoría de Colorcenter o de su pintor. El flujo futuro puede guiar la selección/cotización; las recomendaciones de aplicación requieren la ficha válida del sistema y acompañamiento profesional.
+
+## [2026-11-26] catálogo | Regla de publicación de imágenes Autolack
+- El propietario precisó que no se suba a la web ninguna imagen de producto que no tenga su ficha técnica correspondiente. Se actualizaron inventario, estado y catálogo; no se copiaron imágenes nuevas a `landing/public/`.
+- Revisión recursiva: 114 PDF y 42 PNG en `Docs/`; Autolack contiene 114 PDF y 33 capturas. Los PDF Autolack representan 20 grupos de contenido, con 41 copias idénticas de “Entonadores PS”.
+- Se excluyen del catálogo web las imágenes sin ficha coincidente y se registran discrepancias para aclarar con el fabricante. Los originales permanecen en Docs.
+
+## [2026-11-26] simulador y catálogo | Actualización para vista previa
+- Se agregaron resúmenes cortos por familia Autolack respaldados por fichas técnicas recibidas. Las referencias a Barniz Express/Plus se identifican con ficha propia pendiente; no se publicaron imágenes nuevas sin correspondencia técnica comprobada.
+- Se hizo más visible la luz de freno trasera del modelo conceptual 3D al mejorar su escala y emisión roja. Revisión visual manual en la vista 3D tras girar el auto.
+- Vista previa local: `http://127.0.0.1:3001/`. Build, lint y pruebas no ejecutadas.
+
+## [2026-11-26] portada y catálogo | Recortes vinculados a fichas
+- Se amplió el espacio asignado al abanico cromático del hero y se revisó a 1366 px; la paleta se ve más grande y conserva el flujo de una columna en móvil.
+- Se integraron tres imágenes baslac (20-24, 40-10, 40-40) con fichas oficiales enlazadas, y cuatro recortes de tarjetas Autolack (PUR DTM, epóxico industrial, masilla poliéster y Diluyente PUR ATL) con PDF local correspondiente. Originales en Docs siguen intactos. No se incorporaron imágenes sin ficha coincidente; no hubo fichas Baslac locales.
+- Se retiró del área pública una foto previa de tres envases sin fichas técnicas asociadas y se sustituyó por una imagen ilustrativa Pexels con crédito/licencia ya documentados.
+- Se actualizaron catálogo, inventario, estado e índice de wiki. Build `npm.cmd run build` completado; advertencia de chunk JavaScript mayor a 500 kB. Revisión visual manual móvil (390 px) y escritorio (1366 px); lint y pruebas no ejecutados. Sin publicación remota.
+
+## [2026-11-30] campaña y actualización | Carrusel Colorcenter
+- Se creó un carrusel de tres piezas verticales 1080 × 1350 inspirado en las referencias del propietario y con el logo/paleta Colorcenter: Baslac 40-10, Baslac 40-40 y Autolack PUR DTM. Incluye frases gancho, beneficios respaldados por ficha técnica y espacio sin precio.
+- Se entregaron PNG listos para redes, SVG editables con medios/fuente, LEEME con copy y fuentes, y ZIP en `entregables/carrusel-rendimiento/`. Copia local servida desde `landing/public/promos/carrusel-rendimiento/` a petición de cargar las modificaciones de la web.
+- La compilación `npm.cmd run build` terminó correctamente; aviso de fragmento JavaScript superior a 500 kB. `git diff --check` sin errores de espacios. Lint y pruebas no ejecutados.
+- No se pudo actualizar el despliegue Vercel: la terminal no pudo resolver `registry.npmjs.org` para obtener Vercel CLI y el navegador no dejó verificar el panel de Vercel. El URL existente no se alteró y no hubo publicación remota.
+
+## [2026-11-30] interfaz | Bienvenida y movimiento
+- La portada se simplificó a una imagen ilustrativa del pintor con pistola, bienvenida grande y dos opciones principales. Zoom lento continuo con preferencia de movimiento reducido respetada.
+- La paleta cromática de 20 tonos se separó debajo de la bienvenida como segundo bloque. Tarjetas del catálogo/productos y opciones de guía reciben una elevación sutil solo con cursor.
+- Build y prerender correctos; aviso de fragmento 3D mayor a 500 kB. `git diff --check` correcto. Vista previa local en `http://127.0.0.1:3001/`; navegador integrado agotó el tiempo y la inspección visual queda pendiente. Sin publicación remota.
+
+## [2026-11-30] interfaz | Portada centrada y paleta interactiva
+- Se añadió una veladura blanca translúcida sobre la foto de bienvenida, con una capa azul suave para mantener el contraste. El mensaje ahora está centrado y ocupa más espacio.
+- Los dos botones de portada comparten estilo y ancho. Las tarjetas del abanico se elevan al pasar el cursor en dispositivos compatibles y el efecto se omite con movimiento reducido.
+- Revisión visual en navegador móvil; build y prerender completados. Aviso existente de chunk 3D superior a 500 kB. `git diff --check` limpio. Vista previa `http://localhost:3002/`, sin publicación remota.
+
+## [2026-11-30] publicación | Proyecto Vercel no localizado
+- La cuenta autenticada completó la autorización de Vercel CLI. El espacio de equipo `colorcenter` lista cero proyectos; el espacio personal también muestra «Deploy your first project».
+- No se publicó ni creó un proyecto alterno para evitar cambiar el destino o dominio por error. La compilación actual de `landing/` está correcta y `Docs/` permanece fuera del directorio de despliegue.
+- Para completar falta iniciar sesión en el workspace donde existe `color-center-landing` o dar acceso a la cuenta autenticada; después publicar en producción y validar la URL pública.
+
+## [2026-11-30] interfaz | Tipografía y botones de bienvenida
+- «COLORCENTER» quedó unido, en mayúsculas, blanco y más grande que «¡Bienvenido!», que ahora va en amarillo.
+- Los botones de consulta y simulador tienen acabado de vidrio y una animación breve de salto al pasar el cursor; se respeta la preferencia de movimiento reducido.
+- Build y prerender completados; persiste aviso de chunk 3D mayor a 500 kB. Revisión visual del cambio pendiente; no se publicó.
+
+## [2026-11-30] contacto | Número de WhatsApp reemplazado
+- Por indicación del propietario, el nuevo contacto oficial es `+57 318 387 4667`, en reemplazo de `+57 300 442 6477`.
+- Se cambió el dato central usado por botones y mensajes, el contacto mostrado sin JavaScript, las expectativas de URL y la memoria canónica. Build pendiente; pruebas no ejecutadas; sin publicación remota.
+
+## [2026-11-30] publicación | Revisión pública en Vercel
+- Se desplegó la carpeta `landing/` en el nuevo proyecto Vercel `color-center-web-preview`, con alias público `https://color-center-web-preview.vercel.app/`. Estado `READY`; comprobación pública HTTP 200 y revisión visual en navegador.
+- Se verificó el número `+57 318 387 4667` en la portada, productos, catálogo, simulador y pie; el HTML no contiene el número anterior. Imagen promocional y recurso del catálogo responden 200.
+- Es un proyecto separado: el sitio original `color-center-landing.vercel.app` no se modificó. La conexión automática a GitHub falló por falta de Login Connection; publicación manual. `Docs/` no se incluyó. Build y prerender correctos, sin pruebas; aviso de chunk 3D >500 kB.

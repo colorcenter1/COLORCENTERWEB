@@ -2,14 +2,15 @@
 tipo: índice
 estado: vigente
 creado: 2026-11-06
-actualizado: 2026-11-19
+actualizado: 2026-11-30
 tags: [wiki, landing]
 fuentes: [../AGENTS.md]
 ---
 # Índice de la wiki
 
 ## Proyecto
-- Aplicación en `landing/`: [instrucciones de ejecución](../landing/README.md). Vista previa local: [desarrollo](http://127.0.0.1:3000/) y [producción](http://127.0.0.1:4173/) mientras los servidores estén activos.
+- Aplicación en `landing/`: [instrucciones de ejecución](../landing/README.md). [Vista previa pública de revisión](https://color-center-web-preview.vercel.app/) y vista previa local `http://localhost:3002/` mientras el servidor esté activo.
+- [Carrusel promocional para redes](../entregables/carrusel-rendimiento/LEEME.md) — tres PNG listos, SVG editables y paquete descargable.
 - [[estado-del-proyecto]] — código, ejecución, verificaciones y siguiente paso.
 - [[empresa]] — información del negocio, oferta, públicos, canales e identidad.
 

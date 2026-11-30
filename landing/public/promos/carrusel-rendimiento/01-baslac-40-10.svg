@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#001250"/><stop offset="1" stop-color="#0051E0"/></linearGradient>
+    <linearGradient id="halo" x2="0.8" y2="1"><stop stop-color="#00B9D6"/><stop offset="1" stop-color="#0051E0"/></linearGradient>
+    <clipPath id="product"><rect x="474" y="320" width="548" height="670" rx="34"/></clipPath>
+    <style>
+      @font-face{font-family:Archivo;src:url('./medios/archivo-latin.woff2') format('woff2');font-weight:100 900}
+      text{font-family:Archivo,Arial,sans-serif}
+    </style>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <circle cx="870" cy="652" r="410" fill="url(#halo)" opacity=".45"/>
+  <circle cx="870" cy="652" r="340" fill="none" stroke="#FEC909" stroke-width="4" stroke-dasharray="26 18" opacity=".95"/>
+  <path d="M0 238H1080" stroke="#FEC909" stroke-width="6"/>
+  <path d="M0 1080C210 1000 315 1130 525 1080S870 1020 1080 1095V1350H0Z" fill="#071B5A"/>
+  <image href="./medios/logo-color-center.png" x="60" y="44" width="74" height="74"/>
+  <text x="154" y="78" font-size="32" font-weight="900" fill="#fff">COLOR</text><text x="286" y="78" font-size="32" font-weight="500" fill="#08D0E8">CENTER</text>
+  <text x="154" y="108" font-size="16" font-weight="600" fill="#D9E7FF" letter-spacing="2">COLOR • ACABADO • ASESORÍA</text>
+  <text x="1015" y="82" text-anchor="end" font-size="18" font-weight="800" fill="#FEC909">BARNICES  /  01</text>
+  <text x="64" y="305" font-size="20" font-weight="800" fill="#56E5F2" letter-spacing="2">BARNIZ 2K · BASLAC 40-10</text>
+  <text x="60" y="402" font-size="45" font-weight="900" fill="#fff">¿UN RETOQUE?</text>
+  <text x="60" y="478" font-size="53" font-weight="900" fill="#FEC909">LISTO PARA</text>
+  <text x="60" y="554" font-size="62" font-weight="900" fill="#fff">BRILLAR.</text>
+  <path d="M66 604H338" stroke="#FEC909" stroke-width="9" stroke-linecap="round"/>
+  <text x="66" y="656" font-size="25" font-weight="600" fill="#E5F4FF">Secado rápido y fácil de pulir,</text>
+  <text x="66" y="692" font-size="25" font-weight="600" fill="#E5F4FF">pensado para reparaciones pequeñas.</text>
+  <rect x="64" y="748" width="330" height="83" rx="18" fill="#FEC909"/>
+  <text x="90" y="782" font-size="15" font-weight="900" fill="#001250" letter-spacing="1">IDEAL PARA</text>
+  <text x="90" y="812" font-size="24" font-weight="850" fill="#001250">1 o 2 paneles verticales</text>
+  <path d="M559 338L600 294L1032 294L1060 334V975L1028 1007H584L559 974Z" fill="#F5F8FF"/>
+  <image href="./medios/baslac-40-10.jpg" x="575" y="316" width="470" height="681" preserveAspectRatio="xMidYMid meet"/>
+  <rect x="585" y="1010" width="440" height="54" rx="27" fill="#00B9D6"/>
+  <text x="805" y="1045" text-anchor="middle" font-size="20" font-weight="900" fill="#001250" letter-spacing="1">2K PANEL CLEAR  ·  BASLAC</text>
+  <rect x="64" y="1110" width="952" height="124" rx="24" fill="#fff"/>
+  <text x="98" y="1151" font-size="17" font-weight="900" fill="#0051E0" letter-spacing="2">ESPACIO PARA TU PRECIO</text>
+  <path d="M100 1198H518" stroke="#A7B4D0" stroke-width="3" stroke-linecap="round"/>
+  <text x="100" y="1222" font-size="15" font-weight="600" fill="#66728B">Escríbelo aquí antes de publicar</text>
+  <rect x="625" y="1133" width="350" height="77" rx="18" fill="#FEC909"/>
+  <text x="800" y="1181" text-anchor="middle" font-size="19" font-weight="900" fill="#001250">PREGUNTA DISPONIBILIDAD</text>
+  <text x="64" y="1295" font-size="16" font-weight="600" fill="#E4EEFF">FICHA BASLAC EMEA · USO PROFESIONAL · CONFIRMA REFERENCIA LOCAL</text>
+  <text x="1016" y="1295" text-anchor="end" font-size="17" font-weight="900" fill="#FEC909">DESLIZA →</text>
+</svg>

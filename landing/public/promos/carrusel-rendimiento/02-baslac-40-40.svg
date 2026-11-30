@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="blue" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0051E0"/><stop offset="1" stop-color="#00B9D6"/></linearGradient>
+    <clipPath id="can"><rect x="440" y="338" width="590" height="640" rx="32"/></clipPath>
+    <style>@font-face{font-family:Archivo;src:url('./medios/archivo-latin.woff2') format('woff2');font-weight:100 900}text{font-family:Archivo,Arial,sans-serif}</style>
+  </defs>
+  <rect width="1080" height="1350" fill="#F7F9FE"/>
+  <path d="M0 0H1080V270C860 255 780 371 560 345S200 269 0 415Z" fill="#001250"/>
+  <path d="M0 274C220 316 360 432 555 396S850 303 1080 337" fill="none" stroke="#FEC909" stroke-width="10"/>
+  <image href="./medios/logo-color-center.png" x="60" y="44" width="74" height="74"/>
+  <text x="154" y="78" font-size="32" font-weight="900" fill="#fff">COLOR</text><text x="286" y="78" font-size="32" font-weight="500" fill="#08D0E8">CENTER</text>
+  <text x="154" y="108" font-size="16" font-weight="600" fill="#D9E7FF" letter-spacing="2">COLOR • ACABADO • ASESORÍA</text>
+  <text x="1015" y="82" text-anchor="end" font-size="18" font-weight="800" fill="#FEC909">BARNICES  /  02</text>
+  <text x="66" y="493" font-size="68" font-weight="900" fill="#001250">BRILLO</text>
+  <text x="66" y="575" font-size="57" font-weight="900" fill="#0051E0">QUE SE NOTA.</text>
+  <path d="M68 610H424" stroke="#00B9D6" stroke-width="10" stroke-linecap="round"/>
+  <text x="70" y="676" font-size="17" font-weight="850" fill="#0051A7" letter-spacing="1.3">BASLAC 40-40 · 2K UNIVERSAL CLEAR</text>
+  <text x="70" y="734" font-size="25" font-weight="650" fill="#1F2C46">Alto brillo y buena resistencia</text>
+  <text x="70" y="770" font-size="25" font-weight="650" fill="#1F2C46">a la intemperie; fácil de pulir.</text>
+  <rect x="68" y="827" width="310" height="76" rx="18" fill="#001250"/>
+  <text x="223" y="875" text-anchor="middle" font-size="23" font-weight="900" fill="#fff">2–3 manos*</text>
+  <path d="M550 392L590 338H1024L1050 376V967L1019 1001H578L550 965Z" fill="url(#blue)"/>
+  <image href="./medios/baslac-40-40.jpg" x="570" y="362" width="465" height="605" preserveAspectRatio="xMidYMid meet"/>
+  <g transform="translate(722 960) rotate(-4)"><rect x="0" y="0" width="286" height="55" rx="27" fill="#FEC909"/><text x="143" y="36" text-anchor="middle" font-size="18" font-weight="900" fill="#001250">ACABADO UNIVERSAL</text></g>
+  <rect x="64" y="1055" width="952" height="161" rx="25" fill="#001250"/>
+  <text x="100" y="1100" font-size="17" font-weight="900" fill="#00D0E8" letter-spacing="2">PRECIO AÑADIR AQUÍ</text>
+  <text x="100" y="1153" font-size="25" font-weight="700" fill="#fff">Tu producto, tu precio, tu taller.</text>
+  <path d="M662 1149H963" stroke="#FEC909" stroke-width="5" stroke-linecap="round"/>
+  <text x="662" y="1186" font-size="16" font-weight="650" fill="#C9D7F6">Línea en blanco para completar</text>
+  <text x="64" y="1274" font-size="15" font-weight="600" fill="#53627D">*Ficha técnica Baslac EMEA · uso profesional · confirmar referencia local.</text>
+  <text x="1016" y="1274" text-anchor="end" font-size="17" font-weight="900" fill="#0051E0">UN ACABADO A TU MEDIDA →</text>
+</svg>
